@@ -82,6 +82,10 @@ My work is currently centered around:
 
 ---
 
+<p align="center"><img src="showcase.png" alt="Abdul Rehman Saeed — profile showcase" width="100%" /></p>
+
+---
+
 ## 🧩 Capability Matrix
 
 | **Development** | `Full-stack websites` `Web applications` `Responsive design` `Business websites` |
@@ -143,6 +147,10 @@ CLIENT
 ## 📊 Proof of Work
 
 <p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=a9xod&bg_color=111111&color=FF5C1A&line=FF5C1A&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=a9xod&hide_border=true&ring=FF5C1A&fire=FF5C1A&currStreakLabel=FF5C1A" alt="GitHub contribution streak for a9xod" />
 </p>
 
@@ -160,13 +168,7 @@ CLIENT
 | ✔ | Clear communication and honest timelines |
 | ✔ | AI-assisted speed with human quality control |
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=a9xod&show_icons=true&hide_border=true&title_color=FF5C1A&icon_color=FF5C1A&text_color=FFFFFF&bg_color=111111" alt="GitHub stats" height="165" />
-</p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=a9xod&theme=onedark&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
-</p>
 
 ---
 
