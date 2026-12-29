@@ -1,13 +1,11 @@
 <p align="center">
-  <img src="banner.svg" alt="Abdul Rehman Saeed — Website Developer, Brand Identity Design, Email Marketing Specialist" width="100%" />
+  <img src="banner.png" alt="Abdul Rehman Saeed — Website Developer, Brand Identity Design, Email Marketing Specialist" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdul-rehman-saeed-b5677a457/"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://utilovia.com"><strong>Utilovia</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/a9xod"><strong>GitHub</strong></a>
+  <a href="https://www.linkedin.com/in/abdul-rehman-saeed-b5677a457/"><img src="https://img.shields.io/badge/LinkedIn-Connect-ff5c1a?style=for-the-badge&labelColor=111111" alt="Connect on LinkedIn" /></a>
+  <a href="https://utilovia.com"><img src="https://img.shields.io/badge/Utilovia-Live%20Project-111111?style=for-the-badge&labelColor=ff5c1a" alt="Utilovia" /></a>
+  <a href="https://github.com/a9xod"><img src="https://img.shields.io/badge/GitHub-a9xod-111111?style=for-the-badge&labelColor=ff5c1a" alt="GitHub a9xod" /></a>
 </p>
 
 ## &gt; About
@@ -17,11 +15,14 @@
 - Email marketing campaigns and flows that support the website.
 - AI-assisted workflows — faster work, without lowering quality.
 
-## &gt; Services
+## &gt; Stack
 
-| Website Development | Brand Identity | Email Marketing | AI Workflows |
-| --- | --- | --- | --- |
-| Responsive business websites | Logos &amp; visual identity | Campaigns &amp; flows | The method, not the role |
+<p>
+  <img src="https://img.shields.io/badge/Website%20Development-111111?style=for-the-badge&labelColor=ff5c1a" alt="Website Development" />
+  <img src="https://img.shields.io/badge/Brand%20Identity%20Design-111111?style=for-the-badge&labelColor=ff5c1a" alt="Brand Identity Design" />
+  <img src="https://img.shields.io/badge/Email%20Marketing-111111?style=for-the-badge&labelColor=ff5c1a" alt="Email Marketing" />
+  <img src="https://img.shields.io/badge/AI%20Workflows-111111?style=for-the-badge&labelColor=ff5c1a" alt="AI Workflows" />
+</p>
 
 ## &gt; Selected Work
 
