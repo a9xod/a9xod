@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="banner.gif" alt="Abdul Rehman Saeed — Full Stack Developer, Brand Identity Design, Email Marketing Specialist" width="100%" />
+  <img src="banner.png" alt="Abdul Rehman Saeed — Full Stack Developer, Brand Identity Design, Email Marketing Specialist" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF5C1A&center=true&vCenter=true&width=820&lines=I+design+the+brand.+I+build+the+website.;I+grow+it+with+email+marketing." alt="I design the brand. I build the website. I grow it with email marketing." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=820&lines=I+design+the+brand.+I+build+the+website.;I+grow+it+with+email+marketing." alt="I design the brand. I build the website. I grow it with email marketing." />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdul-rehman-saeed-b5677a457/"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF5C1A?style=for-the-badge&labelColor=111111" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Lahore-Pakistan-111111?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Lahore, Pakistan" />
-  <img src="https://img.shields.io/badge/Open_to-International_Clients-FF5C1A?style=for-the-badge&labelColor=111111" alt="Open to international clients" />
+  <a href="https://www.linkedin.com/in/abdul-rehman-saeed-b5677a457/"><img src="https://img.shields.io/badge/LinkedIn-Connect-A855F7?style=for-the-badge&labelColor=1A1033" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Lahore-Pakistan-1A1033?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Lahore, Pakistan" />
+  <img src="https://img.shields.io/badge/Open_to-International_Clients-A855F7?style=for-the-badge&labelColor=1A1033" alt="Open to international clients" />
 </p>
 
 ---
@@ -32,15 +32,19 @@ Most developers hand you a website and disappear. Most designers hand you a logo
 
 ---
 
-## 🚀 Work Showcase
-
-| **[Utilovia](https://utilovia.com)** — Signature Build<br>Free browser-based tools and estimators, live for everyday calculations. | **[Ventwise](https://ventwise.ca)**<br>Air duct cleaning service website for Calgary & Edmonton, Canada. |
-| --- | --- |
-| **[Arnexos Tech](https://arnexostech.store)**<br>Tech accessories online store serving customers in Pakistan. | **Your Business Next**<br>Full-stack website + brand identity + email marketing, one person, end to end. **[Start on LinkedIn](https://www.linkedin.com/in/abdul-rehman-saeed-b5677a457/)** |
+<p align="center"><img src="tech-stack.png" alt="Tech Stack" width="100%" /></p>
 
 ---
 
-## 🧩 Capability Matrix
+<p align="center"><img src="work.png" alt="Work Showcase — Utilovia, Ventwise, Arnexos Tech" width="100%" /></p>
+
+- **[Utilovia](https://utilovia.com)** — free browser-based tools and estimators
+- **[Ventwise](https://ventwise.ca)** — air duct cleaning in Calgary & Edmonton, Canada
+- **[Arnexos Tech](https://arnexostech.store)** — tech accessories store in Pakistan
+
+---
+
+## 🧩 What I Do
 
 | Area | What you get |
 | --- | --- |
@@ -58,14 +62,14 @@ Most developers hand you a website and disappear. Most designers hand you a logo
 ## 🛰️ Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdul-rehman-saeed-b5677a457/"><img src="https://img.shields.io/badge/LinkedIn-Abdul_Rehman_Saeed-FF5C1A?style=for-the-badge&labelColor=111111" alt="LinkedIn" /></a>
-  <a href="https://utilovia.com"><img src="https://img.shields.io/badge/Utilovia-utilovia.com-111111?style=for-the-badge&labelColor=FF5C1A" alt="Utilovia" /></a>
-  <a href="https://github.com/a9xod"><img src="https://img.shields.io/badge/GitHub-a9xod-111111?style=for-the-badge&labelColor=FF5C1A" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/abdul-rehman-saeed-b5677a457/"><img src="https://img.shields.io/badge/LinkedIn-Abdul_Rehman_Saeed-A855F7?style=for-the-badge&labelColor=1A1033" alt="LinkedIn" /></a>
+  <a href="https://utilovia.com"><img src="https://img.shields.io/badge/Utilovia-utilovia.com-1A1033?style=for-the-badge&labelColor=A855F7" alt="Utilovia" /></a>
+  <a href="https://github.com/a9xod"><img src="https://img.shields.io/badge/GitHub-a9xod-1A1033?style=for-the-badge&labelColor=A855F7" alt="GitHub" /></a>
 </p>
 
 <p align="center"><code>DESIGN THE BRAND · BUILD THE WEBSITE · GROW THE CLIENTS</code></p>
 <p align="center">🇵🇰 Lahore, Pakistan — building for international clients.</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:FF5C1A&height=110&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1033,100:A855F7&height=110&section=footer" alt="" width="100%" />
 </p>
