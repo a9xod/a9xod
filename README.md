@@ -1,14 +1,13 @@
 <p align="center">
-  <img src="banner.png" alt="Abdul Rehman Saeed — Full Stack Developer, Brand Identity Design, Email Marketing Specialist" width="100%" />
+  <img src="banner.gif" alt="Abdul Rehman Saeed — Full Stack Developer, Brand Identity Design, Email Marketing Specialist" width="100%" />
 </p>
 
-<h1 align="center">ABDUL REHMAN SAEED™</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF5C1A&center=true&vCenter=true&width=760&lines=Full+Stack+Development+%C2%B7+Brand+Identity;Email+Marketing+%C2%B7+AI-Assisted+Workflows;Building+from+Lahore+for+international+clients" alt="Full Stack Development · Brand Identity · Email Marketing · AI-Assisted Workflows" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF5C1A&center=true&vCenter=true&width=760&lines=I+design+the+brand.+I+build+the+website.;I+grow+it+with+email+marketing.;Full+Stack+%C2%B7+Identity+%C2%B7+AI+Workflows" alt="Full Stack Development · Brand Identity · Email Marketing · AI-Assisted Workflows" />
 </p>
 
-<p align="center"><code>BUILDING WEBSITES AND BRANDS THAT TURN VISITORS INTO CLIENTS</code></p>
+<p align="center"><code>DESIGN THE BRAND · BUILD THE WEBSITE · GROW THE CLIENTS</code></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdul-rehman-saeed-b5677a457/"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF5C1A?style=for-the-badge&labelColor=111111" alt="LinkedIn" /></a>
@@ -24,7 +23,7 @@
 
 ---
 
-## `> whoami`
+## `> ars --profile`
 
 ```text
 NAME        Abdul Rehman Saeed
@@ -50,7 +49,7 @@ My work is currently centered around:
 
 ---
 
-## 🧮 Flagship Project — Utilovia
+## 🧮 Signature Build — Utilovia
 
 **Free Browser Tools & Estimators**
 
@@ -75,7 +74,7 @@ My work is currently centered around:
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Work Showcase
 
 | **[Utilovia](https://utilovia.com)**<br>Free browser-based tools and estimators, live for everyday calculations. | **[Ventwise](https://ventwise.ca)**<br>Air duct cleaning service website for Calgary & Edmonton, Canada. |
 | --- | --- |
@@ -83,7 +82,7 @@ My work is currently centered around:
 
 ---
 
-## ⚙️ Services Arsenal
+## 🧩 Capability Matrix
 
 | **Development** | `Full-stack websites` `Web applications` `Responsive design` `Business websites` |
 | --- | --- |
@@ -93,7 +92,7 @@ My work is currently centered around:
 
 ---
 
-## ⚡ Current Focus
+## 🎯 Focus Board
 
 ```yaml
 building:
@@ -112,7 +111,7 @@ growing:
 
 ---
 
-## 🛠️ How I Work
+## 🛠️ Delivery Pipeline
 
 ```text
 CLIENT
@@ -141,13 +140,52 @@ CLIENT
 
 ---
 
-## 📈 GitHub Activity
+## 📊 Proof of Work
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=a9xod&hide_border=true&ring=FF5C1A&fire=FF5C1A&currStreakLabel=FF5C1A" alt="GitHub contribution streak for a9xod" />
 </p>
 
 ---
+
+---
+
+## ✅ What Clients Get
+
+| ✔ | Included |
+| --- | --- |
+| ✔ | A website that looks professional on phone, tablet, and desktop |
+| ✔ | A brand identity that matches across website and social profiles |
+| ✔ | Email marketing set up to bring visitors back |
+| ✔ | Clear communication and honest timelines |
+| ✔ | AI-assisted speed with human quality control |
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=a9xod&show_icons=true&hide_border=true&title_color=FF5C1A&icon_color=FF5C1A&text_color=FFFFFF&bg_color=111111" alt="GitHub stats" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=a9xod&theme=onedark&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
+</p>
+
+---
+
+## ❓ Before You Message Me
+
+<details>
+<summary><strong>What do you build?</strong></summary>
+Full-stack websites and web applications for businesses — with the brand identity and email marketing around them.
+</details>
+
+<details>
+<summary><strong>Do you work with international clients?</strong></summary>
+Yes. I am based in Lahore, Pakistan and open to clients worldwide.
+</details>
+
+<details>
+<summary><strong>Can you handle design and marketing too?</strong></summary>
+Yes — logo and visual identity, professional profiles, and email campaigns/flows are part of my work, not extras.
+</details>
 
 ## 🛰️ Connect
 
@@ -159,7 +197,7 @@ CLIENT
 
 ---
 
-## 🔥 Philosophy
+## 🔥 Working Principles
 
 ```text
 $ ./mission.sh
